@@ -48,5 +48,7 @@ GEMINI.md
 
 *.png
 *.svg
+# Keep the KPI dashboard so it renders in the README
+!visualization/dashboard_kpis.svg
 
 Grupo 4 ETL LAB 3.pdf

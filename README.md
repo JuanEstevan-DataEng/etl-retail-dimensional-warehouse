@@ -51,10 +51,16 @@ Execute the main orchestrator to run the full process (Data Gen -> Schema -> ETL
 python3 main.py
 ```
 
+## KPI Dashboard
+The `visualization/kpi_dashboard.py` module queries the OLAP star schema and renders a multi-chart
+dashboard of the main business KPIs (revenue by category, profit trends, sales by channel, etc.):
+
+![KPI Dashboard](visualization/dashboard_kpis.svg)
+
 ## Deliverables
 - **`sql/create_tables.sql`**: DDL for schema creation.
 - **`data/warehouse/warehouse_dump.sql`**: Complete database state backup.
-- **`visualization/dashboard_kpis.png`**: Visual dashboard with business insights.
+- **`visualization/dashboard_kpis.svg`**: Visual dashboard with business insights.
 - **`sql/queries.sql`**: SQL scripts for manual KPI verification.
 
 ---
